@@ -1,0 +1,233 @@
+{
+  "fase": 2,
+  "tema": "Permutação Simples e com Repetição",
+  "questoes": [
+    {
+      "id": "F2_Q01",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Quantos anagramas distintos podem ser formados com todas as letras da palavra PEDRA?",
+      "alternativas": [
+        "24",
+        "60",
+        "120",
+        "240",
+        "720"
+      ],
+      "correta": 2,
+      "resolucao": "PEDRA possui 5 letras distintas: P_5 = 5! = 120 anagramas."
+    },
+    {
+      "id": "F2_Q02",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "De quantas maneiras 4 cavaleiros podem se enfileirar diante do trono do Rei?",
+      "alternativas": [
+        "12",
+        "16",
+        "24",
+        "48",
+        "64"
+      ],
+      "correta": 2,
+      "resolucao": "Permutação simples de 4 elementos: 4! = 4 × 3 × 2 × 1 = 24 maneiras."
+    },
+    {
+      "id": "F2_Q03",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Quantos anagramas distintos possui a palavra ARARA?",
+      "alternativas": [
+        "10",
+        "15",
+        "20",
+        "30",
+        "60"
+      ],
+      "correta": 0,
+      "resolucao": "5 letras com 3 'A's e 2 'R's: 5! / (3! × 2!) = 120 / (6 × 2) = 10 anagramas."
+    },
+    {
+      "id": "F2_Q04",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Quantos anagramas da palavra LIVRO começam com a letra L?",
+      "alternativas": [
+        "12",
+        "24",
+        "48",
+        "60",
+        "120"
+      ],
+      "correta": 1,
+      "resolucao": "Fixando 'L' na 1ª posição, permutamos as 4 letras restantes: 4! = 24 anagramas."
+    },
+    {
+      "id": "F2_Q05",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Quantos anagramas distintos podem ser formados com a palavra BANANA?",
+      "alternativas": [
+        "30",
+        "60",
+        "120",
+        "180",
+        "720"
+      ],
+      "correta": 1,
+      "resolucao": "6 letras com 3 'A's e 2 'N's: 6! / (3! × 2!) = 720 / 12 = 60 anagramas."
+    },
+    {
+      "id": "F2_Q06",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "De quantas formas 6 pergaminhos diferentes podem ser organizados lado a lado em uma prateleira?",
+      "alternativas": [
+        "120",
+        "240",
+        "360",
+        "720",
+        "5040"
+      ],
+      "correta": 3,
+      "resolucao": "Permutação simples de 6 objetos: 6! = 720 formas."
+    },
+    {
+      "id": "F2_Q07",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Quantos anagramas da palavra CASTELO começam e terminam por consoante?",
+      "alternativas": [
+        "720",
+        "1440",
+        "2160",
+        "2880",
+        "5040"
+      ],
+      "correta": 1,
+      "resolucao": "CASTELO tem 4 consoantes (C,S,T,L) e 3 vogais. 1ª posição: 4; última: 3; meio: 5! = 120. Total: 4 × 3 × 120 = 1440."
+    },
+    {
+      "id": "F2_Q08",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Quantos números de 4 algarismos distintos podem ser formados usando todos os dígitos {2, 4, 6, 8}?",
+      "alternativas": [
+        "12",
+        "16",
+        "24",
+        "32",
+        "64"
+      ],
+      "correta": 2,
+      "resolucao": "Permutação de 4 dígitos distintos: 4! = 24 números."
+    },
+    {
+      "id": "F2_Q09",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Quantos anagramas distintos possui a palavra ARCO?",
+      "alternativas": [
+        "12",
+        "16",
+        "24",
+        "36",
+        "48"
+      ],
+      "correta": 2,
+      "resolucao": "4 letras distintas: 4! = 24 anagramas."
+    },
+    {
+      "id": "F2_Q10",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Uma sequência de sinais luminosos usa 3 cristais azuis idênticos e 2 cristais vermelhos idênticos enfileirados. Quantos códigos distintos existem?",
+      "alternativas": [
+        "6",
+        "10",
+        "12",
+        "20",
+        "30"
+      ],
+      "correta": 1,
+      "resolucao": "Permutação com repetição: 5! / (3! × 2!) = 120 / 12 = 10 códigos."
+    },
+    {
+      "id": "F2_Q11",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Quantos anagramas da palavra MAGIA existem?",
+      "alternativas": [
+        "24",
+        "30",
+        "60",
+        "90",
+        "120"
+      ],
+      "correta": 2,
+      "resolucao": "5 letras com 2 'A's: 5! / 2! = 120 / 2 = 60 anagramas."
+    },
+    {
+      "id": "F2_Q12",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "De quantos modos 5 guardas podem se sentar em 5 cadeiras numeradas em linha?",
+      "alternativas": [
+        "25",
+        "60",
+        "100",
+        "120",
+        "625"
+      ],
+      "correta": 3,
+      "resolucao": "Permutação de 5 elementos: 5! = 120 modos."
+    },
+    {
+      "id": "F2_Q13",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Quantos anagramas da palavra PORTA têm as vogais O e A juntas, nessa ordem (OA)?",
+      "alternativas": [
+        "12",
+        "24",
+        "48",
+        "60",
+        "120"
+      ],
+      "correta": 1,
+      "resolucao": "Tratando o bloco [OA] como 1 elemento junto de P, R, T: temos 4 elementos -> 4! = 24."
+    },
+    {
+      "id": "F2_Q14",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Quantos anagramas distintos possui a palavra TATU?",
+      "alternativas": [
+        "6",
+        "12",
+        "18",
+        "24",
+        "36"
+      ],
+      "correta": 1,
+      "resolucao": "4 letras com 2 'T's: 4! / 2! = 24 / 2 = 12 anagramas."
+    },
+    {
+      "id": "F2_Q15",
+      "fase": 2,
+      "tema": "Permutação Simples e com Repetição",
+      "enunciado": "Quantos números de 5 algarismos podem ser formados permutando os dígitos do número 11223?",
+      "alternativas": [
+        "15",
+        "20",
+        "30",
+        "60",
+        "120"
+      ],
+      "correta": 2,
+      "resolucao": "5 dígitos com dois '1's e dois '2's: 5! / (2! × 2!) = 120 / 4 = 30 números."
+    }
+  ],
+  "nivel": "Básico",
+  "acertos_para_avancar": 2
+}

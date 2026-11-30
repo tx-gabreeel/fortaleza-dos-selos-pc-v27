@@ -1,0 +1,233 @@
+{
+  "fase": 5,
+  "tema": "Integração de Conceitos",
+  "questoes": [
+    {
+      "id": "F5_Q01",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "O Selo Supremo exige uma chave com 2 vogais distintas dentre {A, E, I, O, U} e 2 consoantes distintas dentre {B, C, D, F}, podendo ser permutadas em qualquer ordem. Quantas chaves existem?",
+      "alternativas": [
+        "360",
+        "720",
+        "1080",
+        "1440",
+        "2160"
+      ],
+      "correta": 3,
+      "resolucao": "Escolher 2 vogais: C(5,2)=10. Escolher 2 consoantes: C(4,2)=6. Permutar as 4 letras: 4!=24. Total: 10 × 6 × 24 = 1440."
+    },
+    {
+      "id": "F5_Q02",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Quantos anagramas distintos da palavra ARCANO começam por vogal?",
+      "alternativas": [
+        "120",
+        "180",
+        "240",
+        "360",
+        "720"
+      ],
+      "correta": 1,
+      "resolucao": "ARCANO tem 6 letras (2 'A's, 1 'O', R, C, N). Começando com 'A': 5! = 120. Começando com 'O': 5!/2! = 60. Total: 120 + 60 = 180."
+    },
+    {
+      "id": "F5_Q03",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Em uma grade 3×3 de pontos, um feitiço liga 3 pontos para formar um triângulo. Sabendo que existem 8 alinhamentos de 3 pontos colineares (3 linhas, 3 colunas e 2 diagonais), quantos triângulos podem ser formados?",
+      "alternativas": [
+        "68",
+        "72",
+        "76",
+        "80",
+        "84"
+      ],
+      "correta": 2,
+      "resolucao": "Total de trios: C(9,3) = 84. Subtraindo os 8 trios colineares: 84 - 8 = 76 triângulos."
+    },
+    {
+      "id": "F5_Q04",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Uma caravana tem 4 guerreiros e 4 arqueiros. Quantas expedições de 4 combatentes possuem mais guerreiros do que arqueiros?",
+      "alternativas": [
+        "16",
+        "17",
+        "20",
+        "24",
+        "32"
+      ],
+      "correta": 1,
+      "resolucao": "3G e 1A: C(4,3)×C(4,1) = 4×4 = 16. 4G e 0A: C(4,4)×C(4,0) = 1×1 = 1. Total: 16 + 1 = 17 expedições."
+    },
+    {
+      "id": "F5_Q05",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Quantos números naturais de 4 algarismos distintos existem usando {0, 1, 2, 3, 4, 5}?",
+      "alternativas": [
+        "180",
+        "240",
+        "300",
+        "360",
+        "625"
+      ],
+      "correta": 2,
+      "resolucao": "Milhar (1 a 5): 5 opções; Centena: 5 opções; Dezena: 4; Unidade: 3. Total: 5 × 5 × 4 × 3 = 300."
+    },
+    {
+      "id": "F5_Q06",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "De quantas formas 3 casais (6 pessoas) podem se sentar em uma fila de 6 cadeiras de modo que cada casal permaneça sentado lado a lado?",
+      "alternativas": [
+        "24",
+        "36",
+        "48",
+        "72",
+        "96"
+      ],
+      "correta": 2,
+      "resolucao": "Permutação dos 3 blocos de casais (3!) × troca interna de cada casal (2! × 2! × 2!): 6 × 8 = 48 formas."
+    },
+    {
+      "id": "F5_Q07",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Um código rúnico é formado permutando os símbolos {α, α, β, γ, δ}. Em quantos códigos os dois símbolos α NÃO ficam adjacentes?",
+      "alternativas": [
+        "24",
+        "36",
+        "48",
+        "60",
+        "72"
+      ],
+      "correta": 1,
+      "resolucao": "Total: 5!/2! = 60. Com αα juntos: 4! = 24. Separados: 60 - 24 = 36 códigos."
+    },
+    {
+      "id": "F5_Q08",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Para abrir o portal final, Kael precisa escolher 3 relíquias dentre 7 disponíveis e organizá-las em 3 altares numerados (1, 2 e 3). De quantos modos ele pode fazer isso?",
+      "alternativas": [
+        "35",
+        "70",
+        "105",
+        "210",
+        "343"
+      ],
+      "correta": 3,
+      "resolucao": "Como os altares são numerados, a ordem importa: A(7,3) = 7 × 6 × 5 = 210 modos."
+    },
+    {
+      "id": "F5_Q09",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Quantos divisores naturais positivos possui o número 72 (fatorado como 2^3 × 3^2)?",
+      "alternativas": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "18"
+      ],
+      "correta": 3,
+      "resolucao": "Pelo PFC aplicado aos expoentes (0..3 para o 2, e 0..2 para o 3): (3 + 1) × (2 + 1) = 4 × 3 = 12 divisores."
+    },
+    {
+      "id": "F5_Q10",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Quantas diagonais possui um octógono convexo (polígono de 8 lados)?",
+      "alternativas": [
+        "14",
+        "16",
+        "20",
+        "24",
+        "28"
+      ],
+      "correta": 2,
+      "resolucao": "Total de segmentos entre 8 vértices menos os 8 lados: C(8,2) - 8 = 28 - 8 = 20 diagonais."
+    },
+    {
+      "id": "F5_Q11",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Em uma sala há 5 portas. De quantos modos Kael pode entrar por uma porta, tocar o altar e sair por qualquer porta, inclusive a mesma usada na entrada?",
+      "alternativas": [
+        "9",
+        "10",
+        "20",
+        "25",
+        "32"
+      ],
+      "correta": 3,
+      "resolucao": "A entrada tem 5 opções. Como a saída pode ser qualquer porta, inclusive a mesma da entrada, também há 5 opções independentes. Pelo PFC: 5 × 5 = 25 modos."
+    },
+    {
+      "id": "F5_Q12",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Quantos anagramas distintos da palavra SELOS existem?",
+      "alternativas": [
+        "30",
+        "60",
+        "90",
+        "120",
+        "240"
+      ],
+      "correta": 1,
+      "resolucao": "5 letras com 2 'S's: 5! / 2! = 120 / 2 = 60 anagramas."
+    },
+    {
+      "id": "F5_Q13",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "De um grupo de 6 magos, 1 será escolhido como Arquimago e outros 2 formarão sua escolta (sem hierarquia entre os dois). Quantas formações existem?",
+      "alternativas": [
+        "30",
+        "45",
+        "60",
+        "90",
+        "120"
+      ],
+      "correta": 2,
+      "resolucao": "Arquimago: 6 opções. Escolta de 2 entre os 5 restantes: C(5,2) = 10. Total: 6 × 10 = 60 formações."
+    },
+    {
+      "id": "F5_Q14",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Quantos números naturais pares de 3 algarismos distintos existem usando {1, 2, 3, 4, 5, 6}?",
+      "alternativas": [
+        "36",
+        "48",
+        "60",
+        "72",
+        "90"
+      ],
+      "correta": 2,
+      "resolucao": "Unidade par ({2, 4, 6}: 3 opções). Restam 5 e 4 opções: 5 × 4 × 3 = 60 números."
+    },
+    {
+      "id": "F5_Q15",
+      "fase": 5,
+      "tema": "Integração de Conceitos",
+      "enunciado": "Ao conquistar os 12 selos dos 5 andares (1, 2, 2, 3 e 4 selos), de quantas ordens diferentes um viajante poderia coletar 3 tipos de gemas (Fogo, Gelo, Raio) em 3 engastes distintos podendo repetir?",
+      "alternativas": [
+        "6",
+        "9",
+        "18",
+        "27",
+        "81"
+      ],
+      "correta": 3,
+      "resolucao": "3 opções em cada um dos 3 engastes: 3 × 3 × 3 = 27 combinações."
+    }
+  ],
+  "nivel": "Difícil",
+  "acertos_para_avancar": 4
+}

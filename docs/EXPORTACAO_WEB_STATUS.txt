@@ -1,0 +1,17 @@
+STATUS: PREPARADO PARA EXPORTAR, NAO EXPORTADO
+
+O projeto agora possui export_presets.cfg com preset Web e scripts de exportacao.
+A pasta build/web e o Fortaleza-dos-Selos-Web.zip serao produzidos pela maquina que
+possui Godot 4.7.2 e Export Templates 4.7.2 instalados.
+
+Nao existe nesta entrega um index.html gerado pelo exportador, nem um link publico.
+O ambiente de preparacao nao possui o executavel Godot e nao consegue resolver
+os hosts de download para buscar os binarios oficiais. Portanto nao foi possivel
+executar --export-release nem validar o jogo em navegador neste ambiente.
+
+Depois de exportar localmente:
+1. confira build/web/index.html e os arquivos .wasm/.pck associados;
+2. sirva build/web em HTTP (nao use file://);
+3. teste menu, controles, audio, colisao, portas, quiz, cinco andares, vitoria e derrota;
+4. envie o conteudo exportado compactado como HTML Game no itch.io;
+5. teste o link publico e somente entao o informe ao professor.

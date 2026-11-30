@@ -1,0 +1,211 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="Script" path="res://src/gameplay/world/dungeon_room.gd" id="1_room"]
+[ext_resource type="PackedScene" path="res://src/scenes/ghost_cyclops.tscn" id="2_ghost"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/dungeon_room_bg_hd.png" id="3_bg"]
+[ext_resource type="PackedScene" path="res://src/scenes/player.tscn" id="4_player"]
+[ext_resource type="PackedScene" path="res://src/scenes/center_rune_altar.tscn" id="5_altar"]
+[ext_resource type="PackedScene" path="res://src/scenes/hud.tscn" id="6_hud"]
+[ext_resource type="PackedScene" path="res://src/scenes/question_modal.tscn" id="7_modal"]
+[ext_resource type="PackedScene" path="res://src/ui/blessing_modal.tscn" id="12_blessing_modal"]
+
+[sub_resource type="RectangleShape2D" id="Wall_H_Half"]
+size = Vector2(376, 80)
+
+[sub_resource type="RectangleShape2D" id="Wall_Bottom_Half"]
+size = Vector2(376, 72)
+
+[sub_resource type="RectangleShape2D" id="Wall_V_Half"]
+size = Vector2(80, 220)
+
+[sub_resource type="RectangleShape2D" id="Door_H_Shape"]
+size = Vector2(104, 84)
+
+[sub_resource type="RectangleShape2D" id="Door_V_Shape"]
+size = Vector2(32, 88)
+
+[sub_resource type="RectangleShape2D" id="Exit_Trigger"]
+size = Vector2(72, 40)
+
+[node name="DungeonRoom" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_room")
+ghost_scene = ExtResource("2_ghost")
+
+[node name="RoomBG" type="Sprite2D" parent="."]
+z_index = 0
+texture = ExtResource("3_bg")
+centered = false
+
+[node name="GeneratedDoorVisuals" type="Node2D" parent="."]
+z_index = 2
+
+[node name="CenterRuneCircle" type="Marker2D" parent="."]
+position = Vector2(480, 358)
+
+[node name="CenterRuneAltar" parent="." instance=ExtResource("5_altar")]
+z_index = 0
+position = Vector2(480, 358)
+
+
+[node name="Walls" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="TopLeftWall" type="CollisionShape2D" parent="Walls"]
+position = Vector2(260, 132)
+shape = SubResource("Wall_H_Half")
+
+[node name="TopRightWall" type="CollisionShape2D" parent="Walls"]
+position = Vector2(700, 132)
+shape = SubResource("Wall_H_Half")
+
+[node name="BottomLeftWall" type="CollisionShape2D" parent="Walls"]
+position = Vector2(260, 590)
+shape = SubResource("Wall_Bottom_Half")
+
+[node name="BottomRightWall" type="CollisionShape2D" parent="Walls"]
+position = Vector2(700, 590)
+shape = SubResource("Wall_Bottom_Half")
+
+[node name="LeftTopWall" type="CollisionShape2D" parent="Walls"]
+position = Vector2(40, 208)
+shape = SubResource("Wall_V_Half")
+
+[node name="LeftBottomWall" type="CollisionShape2D" parent="Walls"]
+position = Vector2(40, 508)
+shape = SubResource("Wall_V_Half")
+
+[node name="RightTopWall" type="CollisionShape2D" parent="Walls"]
+position = Vector2(920, 208)
+shape = SubResource("Wall_V_Half")
+
+[node name="RightBottomWall" type="CollisionShape2D" parent="Walls"]
+position = Vector2(920, 508)
+shape = SubResource("Wall_V_Half")
+
+
+[node name="DoorBarriers" type="Node2D" parent="."]
+z_index = 4
+
+[node name="NorthBarrier" type="StaticBody2D" parent="DoorBarriers"]
+position = Vector2(480, 132)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorBarriers/NorthBarrier"]
+shape = SubResource("Door_H_Shape")
+
+[node name="Visual" type="ColorRect" parent="DoorBarriers/NorthBarrier"]
+offset_left = -48.0
+offset_top = -34.0
+offset_right = 48.0
+offset_bottom = 34.0
+color = Color(0.18, 0.24, 0.36, 0.92)
+
+[node name="SouthBarrier" type="StaticBody2D" parent="DoorBarriers"]
+position = Vector2(480, 590)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorBarriers/SouthBarrier"]
+shape = SubResource("Door_H_Shape")
+
+[node name="Visual" type="ColorRect" parent="DoorBarriers/SouthBarrier"]
+offset_left = -48.0
+offset_top = -34.0
+offset_right = 48.0
+offset_bottom = 34.0
+color = Color(0.18, 0.24, 0.36, 0.92)
+
+[node name="WestBarrier" type="StaticBody2D" parent="DoorBarriers"]
+position = Vector2(72, 358)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorBarriers/WestBarrier"]
+shape = SubResource("Door_V_Shape")
+
+[node name="Visual" type="ColorRect" parent="DoorBarriers/WestBarrier"]
+offset_left = -10.0
+offset_top = -40.0
+offset_right = 10.0
+offset_bottom = 40.0
+color = Color(0.18, 0.24, 0.36, 0.92)
+
+[node name="EastBarrier" type="StaticBody2D" parent="DoorBarriers"]
+position = Vector2(888, 358)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorBarriers/EastBarrier"]
+shape = SubResource("Door_V_Shape")
+
+[node name="Visual" type="ColorRect" parent="DoorBarriers/EastBarrier"]
+offset_left = -10.0
+offset_top = -40.0
+offset_right = 10.0
+offset_bottom = 40.0
+color = Color(0.18, 0.24, 0.36, 0.92)
+
+[node name="DoorExits" type="Node2D" parent="."]
+
+[node name="NorthExit" type="Area2D" parent="DoorExits"]
+position = Vector2(480, 146)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorExits/NorthExit"]
+shape = SubResource("Exit_Trigger")
+debug_color = Color(0, 0, 0, 0)
+
+[node name="SouthExit" type="Area2D" parent="DoorExits"]
+position = Vector2(480, 580)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorExits/SouthExit"]
+shape = SubResource("Exit_Trigger")
+debug_color = Color(0, 0, 0, 0)
+
+[node name="WestExit" type="Area2D" parent="DoorExits"]
+position = Vector2(52, 358)
+rotation = 1.5708
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorExits/WestExit"]
+shape = SubResource("Exit_Trigger")
+debug_color = Color(0, 0, 0, 0)
+
+[node name="EastExit" type="Area2D" parent="DoorExits"]
+position = Vector2(908, 358)
+rotation = 1.5708
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorExits/EastExit"]
+shape = SubResource("Exit_Trigger")
+debug_color = Color(0, 0, 0, 0)
+
+[node name="Player" parent="." instance=ExtResource("4_player")]
+position = Vector2(480, 445)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(480, 358)
+zoom = Vector2(1.35, 1.35)
+limit_left = 0
+limit_top = 0
+limit_right = 960
+limit_bottom = 716
+position_smoothing_enabled = false
+rotation_smoothing_enabled = false
+drag_horizontal_enabled = false
+drag_vertical_enabled = false
+enabled = true
+
+[node name="HUD" parent="." instance=ExtResource("6_hud")]
+
+[node name="QuestionModal" parent="." instance=ExtResource("7_modal")]
+
+[node name="BlessingModal" parent="." instance=ExtResource("12_blessing_modal")]

@@ -1,0 +1,950 @@
+[gd_resource type="SpriteFrames" load_steps=201 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_east_0.png" id="1_idle_east_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_east_1.png" id="2_idle_east_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_east_2.png" id="3_idle_east_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_east_3.png" id="4_idle_east_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_east_0.png" id="5_walk_east_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_east_1.png" id="6_walk_east_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_east_2.png" id="7_walk_east_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_east_3.png" id="8_walk_east_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_east_4.png" id="9_walk_east_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_east_5.png" id="10_walk_east_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_east_6.png" id="11_walk_east_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_east_7.png" id="12_walk_east_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_0.png" id="13_bow_east_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_1.png" id="14_bow_east_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_2.png" id="15_bow_east_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_3.png" id="16_bow_east_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_4.png" id="17_bow_east_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_5.png" id="18_bow_east_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_6.png" id="19_bow_east_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_7.png" id="20_bow_east_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_8.png" id="21_bow_east_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_9.png" id="22_bow_east_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_10.png" id="23_bow_east_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_11.png" id="24_bow_east_11"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_east_12.png" id="25_bow_east_12"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_east_0.png" id="26_idle_south_east_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_east_1.png" id="27_idle_south_east_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_east_2.png" id="28_idle_south_east_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_east_3.png" id="29_idle_south_east_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_east_0.png" id="30_walk_south_east_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_east_1.png" id="31_walk_south_east_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_east_2.png" id="32_walk_south_east_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_east_3.png" id="33_walk_south_east_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_east_4.png" id="34_walk_south_east_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_east_5.png" id="35_walk_south_east_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_east_6.png" id="36_walk_south_east_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_east_7.png" id="37_walk_south_east_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_0.png" id="38_bow_south_east_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_1.png" id="39_bow_south_east_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_2.png" id="40_bow_south_east_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_3.png" id="41_bow_south_east_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_4.png" id="42_bow_south_east_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_5.png" id="43_bow_south_east_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_6.png" id="44_bow_south_east_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_7.png" id="45_bow_south_east_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_8.png" id="46_bow_south_east_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_9.png" id="47_bow_south_east_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_10.png" id="48_bow_south_east_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_11.png" id="49_bow_south_east_11"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_east_12.png" id="50_bow_south_east_12"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_0.png" id="51_idle_south_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_1.png" id="52_idle_south_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_2.png" id="53_idle_south_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_3.png" id="54_idle_south_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_0.png" id="55_walk_south_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_1.png" id="56_walk_south_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_2.png" id="57_walk_south_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_3.png" id="58_walk_south_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_4.png" id="59_walk_south_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_5.png" id="60_walk_south_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_6.png" id="61_walk_south_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_7.png" id="62_walk_south_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_0.png" id="63_bow_south_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_1.png" id="64_bow_south_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_2.png" id="65_bow_south_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_3.png" id="66_bow_south_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_4.png" id="67_bow_south_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_5.png" id="68_bow_south_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_6.png" id="69_bow_south_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_7.png" id="70_bow_south_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_8.png" id="71_bow_south_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_9.png" id="72_bow_south_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_10.png" id="73_bow_south_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_11.png" id="74_bow_south_11"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_12.png" id="75_bow_south_12"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_west_0.png" id="76_idle_south_west_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_west_1.png" id="77_idle_south_west_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_west_2.png" id="78_idle_south_west_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_south_west_3.png" id="79_idle_south_west_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_west_0.png" id="80_walk_south_west_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_west_1.png" id="81_walk_south_west_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_west_2.png" id="82_walk_south_west_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_west_3.png" id="83_walk_south_west_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_west_4.png" id="84_walk_south_west_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_west_5.png" id="85_walk_south_west_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_west_6.png" id="86_walk_south_west_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_south_west_7.png" id="87_walk_south_west_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_0.png" id="88_bow_south_west_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_1.png" id="89_bow_south_west_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_2.png" id="90_bow_south_west_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_3.png" id="91_bow_south_west_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_4.png" id="92_bow_south_west_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_5.png" id="93_bow_south_west_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_6.png" id="94_bow_south_west_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_7.png" id="95_bow_south_west_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_8.png" id="96_bow_south_west_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_9.png" id="97_bow_south_west_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_10.png" id="98_bow_south_west_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_11.png" id="99_bow_south_west_11"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_south_west_12.png" id="100_bow_south_west_12"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_west_0.png" id="101_idle_west_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_west_1.png" id="102_idle_west_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_west_2.png" id="103_idle_west_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_west_3.png" id="104_idle_west_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_west_0.png" id="105_walk_west_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_west_1.png" id="106_walk_west_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_west_2.png" id="107_walk_west_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_west_3.png" id="108_walk_west_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_west_4.png" id="109_walk_west_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_west_5.png" id="110_walk_west_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_west_6.png" id="111_walk_west_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_west_7.png" id="112_walk_west_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_0.png" id="113_bow_west_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_1.png" id="114_bow_west_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_2.png" id="115_bow_west_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_3.png" id="116_bow_west_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_4.png" id="117_bow_west_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_5.png" id="118_bow_west_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_6.png" id="119_bow_west_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_7.png" id="120_bow_west_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_8.png" id="121_bow_west_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_9.png" id="122_bow_west_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_10.png" id="123_bow_west_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_11.png" id="124_bow_west_11"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_west_12.png" id="125_bow_west_12"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_west_0.png" id="126_idle_north_west_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_west_1.png" id="127_idle_north_west_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_west_2.png" id="128_idle_north_west_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_west_3.png" id="129_idle_north_west_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_west_0.png" id="130_walk_north_west_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_west_1.png" id="131_walk_north_west_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_west_2.png" id="132_walk_north_west_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_west_3.png" id="133_walk_north_west_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_west_4.png" id="134_walk_north_west_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_west_5.png" id="135_walk_north_west_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_west_6.png" id="136_walk_north_west_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_west_7.png" id="137_walk_north_west_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_0.png" id="138_bow_north_west_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_1.png" id="139_bow_north_west_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_2.png" id="140_bow_north_west_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_3.png" id="141_bow_north_west_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_4.png" id="142_bow_north_west_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_5.png" id="143_bow_north_west_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_6.png" id="144_bow_north_west_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_7.png" id="145_bow_north_west_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_8.png" id="146_bow_north_west_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_9.png" id="147_bow_north_west_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_10.png" id="148_bow_north_west_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_11.png" id="149_bow_north_west_11"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_west_12.png" id="150_bow_north_west_12"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_0.png" id="151_idle_north_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_1.png" id="152_idle_north_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_2.png" id="153_idle_north_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_3.png" id="154_idle_north_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_0.png" id="155_walk_north_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_1.png" id="156_walk_north_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_2.png" id="157_walk_north_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_3.png" id="158_walk_north_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_4.png" id="159_walk_north_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_5.png" id="160_walk_north_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_6.png" id="161_walk_north_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_7.png" id="162_walk_north_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_0.png" id="163_bow_north_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_1.png" id="164_bow_north_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_2.png" id="165_bow_north_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_3.png" id="166_bow_north_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_4.png" id="167_bow_north_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_5.png" id="168_bow_north_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_6.png" id="169_bow_north_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_7.png" id="170_bow_north_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_8.png" id="171_bow_north_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_9.png" id="172_bow_north_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_10.png" id="173_bow_north_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_11.png" id="174_bow_north_11"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_12.png" id="175_bow_north_12"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_east_0.png" id="176_idle_north_east_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_east_1.png" id="177_idle_north_east_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_east_2.png" id="178_idle_north_east_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/idle_north_east_3.png" id="179_idle_north_east_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_east_0.png" id="180_walk_north_east_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_east_1.png" id="181_walk_north_east_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_east_2.png" id="182_walk_north_east_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_east_3.png" id="183_walk_north_east_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_east_4.png" id="184_walk_north_east_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_east_5.png" id="185_walk_north_east_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_east_6.png" id="186_walk_north_east_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/walk_north_east_7.png" id="187_walk_north_east_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_0.png" id="188_bow_north_east_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_1.png" id="189_bow_north_east_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_2.png" id="190_bow_north_east_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_3.png" id="191_bow_north_east_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_4.png" id="192_bow_north_east_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_5.png" id="193_bow_north_east_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_6.png" id="194_bow_north_east_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_7.png" id="195_bow_north_east_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_8.png" id="196_bow_north_east_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_9.png" id="197_bow_north_east_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_10.png" id="198_bow_north_east_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_11.png" id="199_bow_north_east_11"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kael/bow_north_east_12.png" id="200_bow_north_east_12"]
+
+[resource]
+animations = [
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_idle_east_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_idle_east_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_idle_east_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_idle_east_3")
+}],
+"loop": true,
+"name": &"idle_east",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_walk_east_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_walk_east_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_walk_east_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_walk_east_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_walk_east_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_walk_east_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_walk_east_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_walk_east_7")
+}],
+"loop": true,
+"name": &"walk_east",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_bow_east_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_bow_east_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_bow_east_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_bow_east_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_bow_east_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_bow_east_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_bow_east_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_bow_east_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_bow_east_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_bow_east_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_bow_east_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_bow_east_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_bow_east_12")
+}],
+"loop": false,
+"name": &"bow_east",
+"speed": 18.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_idle_south_east_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_idle_south_east_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_idle_south_east_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_idle_south_east_3")
+}],
+"loop": true,
+"name": &"idle_south_east",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_walk_south_east_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_walk_south_east_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_walk_south_east_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_walk_south_east_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_walk_south_east_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_walk_south_east_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_walk_south_east_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_walk_south_east_7")
+}],
+"loop": true,
+"name": &"walk_south_east",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_bow_south_east_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_bow_south_east_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_bow_south_east_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_bow_south_east_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_bow_south_east_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_bow_south_east_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_bow_south_east_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_bow_south_east_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_bow_south_east_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_bow_south_east_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_bow_south_east_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_bow_south_east_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_bow_south_east_12")
+}],
+"loop": false,
+"name": &"bow_south_east",
+"speed": 18.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("51_idle_south_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_idle_south_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_idle_south_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_idle_south_3")
+}],
+"loop": true,
+"name": &"idle_south",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("55_walk_south_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_walk_south_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_walk_south_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_walk_south_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_walk_south_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_walk_south_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_walk_south_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_walk_south_7")
+}],
+"loop": true,
+"name": &"walk_south",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("63_bow_south_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_bow_south_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_bow_south_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_bow_south_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_bow_south_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_bow_south_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_bow_south_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_bow_south_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_bow_south_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_bow_south_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_bow_south_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_bow_south_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_bow_south_12")
+}],
+"loop": false,
+"name": &"bow_south",
+"speed": 18.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("76_idle_south_west_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_idle_south_west_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_idle_south_west_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_idle_south_west_3")
+}],
+"loop": true,
+"name": &"idle_south_west",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("80_walk_south_west_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_walk_south_west_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_walk_south_west_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_walk_south_west_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_walk_south_west_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_walk_south_west_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_walk_south_west_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_walk_south_west_7")
+}],
+"loop": true,
+"name": &"walk_south_west",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("88_bow_south_west_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_bow_south_west_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_bow_south_west_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_bow_south_west_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_bow_south_west_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_bow_south_west_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_bow_south_west_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_bow_south_west_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_bow_south_west_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_bow_south_west_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_bow_south_west_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_bow_south_west_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_bow_south_west_12")
+}],
+"loop": false,
+"name": &"bow_south_west",
+"speed": 18.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("101_idle_west_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_idle_west_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_idle_west_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_idle_west_3")
+}],
+"loop": true,
+"name": &"idle_west",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("105_walk_west_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_walk_west_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_walk_west_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_walk_west_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_walk_west_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_walk_west_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_walk_west_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_walk_west_7")
+}],
+"loop": true,
+"name": &"walk_west",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("113_bow_west_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_bow_west_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_bow_west_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_bow_west_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_bow_west_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_bow_west_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119_bow_west_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120_bow_west_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121_bow_west_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_bow_west_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_bow_west_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_bow_west_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125_bow_west_12")
+}],
+"loop": false,
+"name": &"bow_west",
+"speed": 18.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("126_idle_north_west_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_idle_north_west_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_idle_north_west_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("129_idle_north_west_3")
+}],
+"loop": true,
+"name": &"idle_north_west",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("130_walk_north_west_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131_walk_north_west_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("132_walk_north_west_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("133_walk_north_west_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("134_walk_north_west_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("135_walk_north_west_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("136_walk_north_west_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("137_walk_north_west_7")
+}],
+"loop": true,
+"name": &"walk_north_west",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("138_bow_north_west_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("139_bow_north_west_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140_bow_north_west_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141_bow_north_west_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("142_bow_north_west_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("143_bow_north_west_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("144_bow_north_west_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("145_bow_north_west_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("146_bow_north_west_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("147_bow_north_west_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("148_bow_north_west_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("149_bow_north_west_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("150_bow_north_west_12")
+}],
+"loop": false,
+"name": &"bow_north_west",
+"speed": 18.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("151_idle_north_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("152_idle_north_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("153_idle_north_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("154_idle_north_3")
+}],
+"loop": true,
+"name": &"idle_north",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("155_walk_north_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("156_walk_north_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("157_walk_north_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158_walk_north_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("159_walk_north_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("160_walk_north_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("161_walk_north_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("162_walk_north_7")
+}],
+"loop": true,
+"name": &"walk_north",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("163_bow_north_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("164_bow_north_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("165_bow_north_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("166_bow_north_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167_bow_north_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("168_bow_north_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("169_bow_north_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("170_bow_north_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("171_bow_north_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("172_bow_north_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("173_bow_north_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("174_bow_north_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("175_bow_north_12")
+}],
+"loop": false,
+"name": &"bow_north",
+"speed": 18.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("176_idle_north_east_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("177_idle_north_east_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("178_idle_north_east_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("179_idle_north_east_3")
+}],
+"loop": true,
+"name": &"idle_north_east",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("180_walk_north_east_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("181_walk_north_east_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182_walk_north_east_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("183_walk_north_east_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_walk_north_east_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_walk_north_east_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("186_walk_north_east_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("187_walk_north_east_7")
+}],
+"loop": true,
+"name": &"walk_north_east",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("188_bow_north_east_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("189_bow_north_east_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("190_bow_north_east_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("191_bow_north_east_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("192_bow_north_east_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("193_bow_north_east_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("194_bow_north_east_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("195_bow_north_east_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("196_bow_north_east_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("197_bow_north_east_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("198_bow_north_east_10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("199_bow_north_east_11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("200_bow_north_east_12")
+}],
+"loop": false,
+"name": &"bow_north_east",
+"speed": 18.0
+}
+]

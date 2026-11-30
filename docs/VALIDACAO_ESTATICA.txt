@@ -1,0 +1,36 @@
+FORTALEZA DOS SELOS V26 — REGISTRO DE VALIDAÇÃO ESTÁTICA
+Data: 2026-11-30
+
+1) Banco de questões
+Verificando assets/data/questions/fase1.json: 15 questões encontradas.
+Verificando assets/data/questions/fase2.json: 15 questões encontradas.
+Verificando assets/data/questions/fase3.json: 15 questões encontradas.
+Verificando assets/data/questions/fase4.json: 15 questões encontradas.
+Verificando assets/data/questions/fase5.json: 15 questões encontradas.
+
+SUCESSO: Todos os bancos de questões estão íntegros e validados!
+
+2) Integridade da entrega
+[OK] Fase 1: 15 questões, cinco alternativas e resoluções presentes; meta 1 (Fácil)
+[OK] Fase 2: 15 questões, cinco alternativas e resoluções presentes; meta 2 (Básico)
+[OK] Fase 3: 15 questões, cinco alternativas e resoluções presentes; meta 2 (Intermediário)
+[OK] Fase 4: 15 questões, cinco alternativas e resoluções presentes; meta 3 (Avançado)
+[OK] Fase 5: 15 questões, cinco alternativas e resoluções presentes; meta 4 (Difícil)
+[OK] Total de 75 questões (15 por fase)
+[OK] Soma de metas de progressão = 12 Selos (1 + 2 + 2 + 3 + 4)
+[OK] Todos os caminhos res:// estáticos encontrados nos scripts/cenas/configuração existem
+[OK] 1 referência(s) dinâmicas com placeholder foram ignoradas na checagem de caminhos
+[OK] Cena inicial configurada para MainMenu.tscn
+[OK] Autoloads EventBus, GameState, MathEngine e AudioManager declarados
+[OK] Trilha e efeitos OGG presentes e com cabeçalho válido
+[OK] Materiais acadêmicos e de publicação presentes
+[OK] Cenas principais encontradas
+
+Resumo: 14 verificações informativas; 0 erro(s).
+VALIDAÇÃO ESTÁTICA CONCLUÍDA. Abra o projeto no Godot para validar parsing/importação e runtime.
+
+3) Verificação Python dos utilitários
+[OK] ferramentas Python compilam sem erro
+
+4) Limite de validação
+O executável Godot não está disponível neste ambiente. Parser/importação e testes de runtime devem ser executados no Godot 4.x da equipe, conforme docs/QA_CHECKLIST.md.

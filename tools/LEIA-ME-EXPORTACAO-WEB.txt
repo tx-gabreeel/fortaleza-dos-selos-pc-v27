@@ -1,0 +1,19 @@
+FORTALEZA DOS SELOS - EXPORTACAO E TESTE WEB (WINDOWS)
+
+1) Instale Godot 4.7.2 Standard e os Export Templates 4.7.2.
+2) Abra project.godot uma vez e confira se o projeto abre sem erros.
+3) Execute EXPORTAR_WEB.bat e aguarde a exportacao real.
+4) O resultado devera ser build/web/index.html e os arquivos .wasm/.pck/.js associados.
+5) NAO abra index.html com duplo clique. Isso usa file:// e pode causar
+   erro "Failed to fetch" porque o navegador bloqueia o carregamento dos arquivos.
+6) Execute ABRIR_JOGO_WEB.bat. Ele inicia um servidor HTTP somente local
+   (127.0.0.1), abre o navegador e serve os arquivos com os MIME types corretos.
+7) Mantenha a janela do servidor aberta enquanto testa. Encerre com Ctrl+C.
+8) Depois de testar tudo localmente, compacte o CONTEUDO de build/web (index.html
+   diretamente na raiz do ZIP) e envie como HTML Game ao itch.io.
+
+Se ainda aparecer "Failed to fetch":
+- confirme que build/web contem index.html, .wasm, .pck e .js referenciados;
+- confira na janela do servidor se os pedidos desses arquivos retornam HTTP 200;
+- abra F12 > Console e Network e procure o primeiro arquivo com erro (404/403);
+- envie uma captura dessa mensagem para diagnostico.

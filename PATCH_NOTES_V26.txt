@@ -1,0 +1,39 @@
+FORTALEZA DOS SELOS — VERSÃO 26 (EDIÇÃO DE ENTREGA ACADÊMICA)
+
+Base: V25
+Engine alvo: Godot 4.3+
+
+PRINCIPAIS AJUSTES
+- Regras de campanha documentadas conforme Projeto 2.
+- Progressão 1/2/2/3/4 acertos, total de 12 Selos.
+- 75 perguntas: 15 por fase, com alternativas, gabarito e resolução.
+- Shuffle bag independente em cada fase, sem repetição até esgotar itens inéditos.
+- Condição de derrota por 30 minutos, seis respostas incorretas ou corações zerados.
+- Relógio da campanha continua durante o modal de questão; regeneração e mundo permanecem pausados.
+- Correção do fluxo do modal quando o limite de erros encerra a partida.
+- Reinício de campanha limpa recursos, instabilidade, bônus, flechas, progresso e sorteio.
+- Trilha ambiente original e efeitos OGG originais, controlados por AudioManager.
+- HUD com cronômetro, indicadores de fase/Selos e resumo de vitória/derrota.
+- Documentação: README, relatório técnico, banco comentado, roteiro, slides e checklist de QA.
+- Instruções de publicação no GitHub e exportação Windows/Web.
+
+VALIDAÇÃO ESTÁTICA EXECUTADA
+- tools/validate_questions.py: passou.
+- tools/validate_delivery.py: passou com 0 erros.
+- 5 bancos JSON, 75 questões, 15 por fase.
+- Soma das metas: 12 acertos.
+- Caminhos res:// estáticos encontrados em scripts/cenas/configuração: resolvidos.
+- Cabeçalhos dos arquivos OGG conferidos.
+- Apresentação renderizada em 12 slides e slides_test.py: sem overflow.
+- Documentos DOCX renderizados para inspeção visual.
+
+LIMITAÇÃO CONHECIDA
+- O executável Godot não estava disponível no ambiente de preparação. Não foi possível executar importação, parsing GDScript pelo editor nem teste de runtime.
+- Nenhum repositório GitHub remoto ou link web do jogo foi criado. A conta conectada não tinha um repositório adequado para este projeto e as ações disponíveis não incluem criar repositório.
+- A exportação Windows/Web ainda depende dos Export Templates instalados no Godot da equipe.
+
+ANTES DE ENTREGAR AO PROFESSOR
+1. Abrir o projeto no Godot 4.3+ e executar docs/QA_CHECKLIST.md.
+2. Preencher equipe, turma e data nos documentos.
+3. Criar um repositório GitHub próprio e seguir docs/GITHUB_PUBLICACAO.md.
+4. Exportar e testar build Windows/Web; inserir o link real no README após hospedagem.

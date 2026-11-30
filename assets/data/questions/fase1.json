@@ -1,0 +1,233 @@
+{
+  "fase": 1,
+  "tema": "Princípio Fundamental da Contagem",
+  "questoes": [
+    {
+      "id": "F1_Q01",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Uma taverna medieval oferece 3 tipos de pão, 4 tipos de carne e 2 molhos especiais. De quantos modos distintos um viajante pode montar um sanduíche escolhendo um item de cada categoria?",
+      "alternativas": [
+        "9",
+        "12",
+        "24",
+        "32",
+        "48"
+      ],
+      "correta": 2,
+      "resolucao": "Pelo PFC: 3 × 4 × 2 = 24 sanduíches distintos."
+    },
+    {
+      "id": "F1_Q02",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Um cofre rúnico possui 3 discos giratórios, cada um numerado de 0 a 9. Quantas combinações de senha de 3 dígitos são possíveis permitindo repetição?",
+      "alternativas": [
+        "30",
+        "720",
+        "900",
+        "1000",
+        "1030"
+      ],
+      "correta": 3,
+      "resolucao": "Cada disco tem 10 possibilidades: 10 × 10 × 10 = 1000 senhas possíveis."
+    },
+    {
+      "id": "F1_Q03",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Para ir da Vila de Arden até a Ponte de Pedra há 4 trilhas, e da Ponte de Pedra até a Fortaleza dos Selos há 5 trilhas. Quantos trajetos diferentes levam da Vila até a Fortaleza passando pela Ponte?",
+      "alternativas": [
+        "9",
+        "16",
+        "20",
+        "25",
+        "32"
+      ],
+      "correta": 2,
+      "resolucao": "Multiplicando as escolhas de cada etapa: 4 × 5 = 20 trajetos."
+    },
+    {
+      "id": "F1_Q04",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Uma moeda antiga é lançada 4 vezes seguidas sobre o altar. Quantas sequências diferentes de resultados (cara ou coroa) podem ocorrer?",
+      "alternativas": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "32"
+      ],
+      "correta": 3,
+      "resolucao": "São 2 resultados possíveis em cada um dos 4 lançamentos: 2^4 = 16 sequências."
+    },
+    {
+      "id": "F1_Q05",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Um patrulheiro pode escolher entre 5 capas, 4 túnicas e 3 pares de botas. De quantas maneiras diferentes ele pode compor seu uniforme completo?",
+      "alternativas": [
+        "12",
+        "35",
+        "45",
+        "60",
+        "120"
+      ],
+      "correta": 3,
+      "resolucao": "Pelo PFC: 5 × 4 × 3 = 60 composições diferentes."
+    },
+    {
+      "id": "F1_Q06",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Quantos números naturais de 3 algarismos distintos podem ser formados utilizando apenas os dígitos {1, 2, 3, 4, 5}?",
+      "alternativas": [
+        "15",
+        "60",
+        "100",
+        "120",
+        "125"
+      ],
+      "correta": 1,
+      "resolucao": "5 opções para centena, 4 para dezena e 3 para unidade: 5 × 4 × 3 = 60 números."
+    },
+    {
+      "id": "F1_Q07",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Um código de acesso é formado por 2 letras distintas dentre {A, B, C, D} seguidas de 2 algarismos distintos dentre {1, 2, 3}. Quantos códigos existem?",
+      "alternativas": [
+        "24",
+        "36",
+        "48",
+        "72",
+        "144"
+      ],
+      "correta": 3,
+      "resolucao": "Letras: 4 × 3 = 12 modos. Algarismos: 3 × 2 = 6 modos. Total: 12 × 6 = 72 códigos."
+    },
+    {
+      "id": "F1_Q08",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Uma torre de vigia possui 6 portas no térreo. De quantos modos um guarda pode entrar por uma porta e sair por outra porta diferente?",
+      "alternativas": [
+        "11",
+        "12",
+        "25",
+        "30",
+        "36"
+      ],
+      "correta": 3,
+      "resolucao": "6 opções para entrar e 5 opções para sair: 6 × 5 = 30 modos."
+    },
+    {
+      "id": "F1_Q09",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Quantos números pares de 3 algarismos distintos podem ser formados com os dígitos {1, 2, 3, 4, 5}?",
+      "alternativas": [
+        "12",
+        "24",
+        "36",
+        "48",
+        "60"
+      ],
+      "correta": 1,
+      "resolucao": "Unidade par ({2, 4}: 2 opções); restam 4 e 3 opções para centena e dezena: 4 × 3 × 2 = 24."
+    },
+    {
+      "id": "F1_Q10",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Um pergaminho contém 5 perguntas de Verdadeiro ou Falso. De quantas maneiras diferentes um aprendiz pode preencher todas as respostas?",
+      "alternativas": [
+        "10",
+        "16",
+        "25",
+        "32",
+        "64"
+      ],
+      "correta": 3,
+      "resolucao": "Cada pergunta tem 2 opções (V ou F): 2^5 = 32 gabaritos possíveis."
+    },
+    {
+      "id": "F1_Q11",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Uma bandeira tem 3 faixas verticais. Dispondo de 4 cores diferentes, de quantos modos podemos pintá-la de modo que faixas vizinhas não tenham a mesma cor?",
+      "alternativas": [
+        "12",
+        "24",
+        "36",
+        "48",
+        "64"
+      ],
+      "correta": 2,
+      "resolucao": "1ª faixa: 4 cores; 2ª faixa: 3 cores; 3ª faixa: 3 cores. Total: 4 × 3 × 3 = 36."
+    },
+    {
+      "id": "F1_Q12",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Quantos múltiplos de 5 com 3 algarismos distintos podem ser formados usando os dígitos {1, 2, 3, 4, 5, 6}?",
+      "alternativas": [
+        "15",
+        "20",
+        "24",
+        "30",
+        "36"
+      ],
+      "correta": 1,
+      "resolucao": "A unidade deve ser 5 (1 opção). Restam 5 × 4 × 1 = 20 múltiplos de 5."
+    },
+    {
+      "id": "F1_Q13",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "De X até Z passando por Y há 3 estradas de X a Y e 4 de Y a Z. Quantas viagens de ida e volta (X -> Y -> Z -> Y -> X) existem sem repetir estrada na volta?",
+      "alternativas": [
+        "36",
+        "48",
+        "72",
+        "96",
+        "144"
+      ],
+      "correta": 2,
+      "resolucao": "Ida: 3 × 4 = 12. Volta sem repetir: 3 × 2 = 6. Total: 12 × 6 = 72 viagens."
+    },
+    {
+      "id": "F1_Q14",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Quantos números naturais de 3 algarismos existem no sistema decimal (de 100 a 999)?",
+      "alternativas": [
+        "729",
+        "810",
+        "899",
+        "900",
+        "999"
+      ],
+      "correta": 3,
+      "resolucao": "Centena (1 a 9): 9 opções; Dezena (0 a 9): 10; Unidade (0 a 9): 10. Total: 9 × 10 × 10 = 900."
+    },
+    {
+      "id": "F1_Q15",
+      "fase": 1,
+      "tema": "Princípio Fundamental da Contagem",
+      "enunciado": "Um artesão grava selos com 1 vogal dentre {A, E, I, O, U} seguida de 2 algarismos quaisquer de 0 a 9. Quantos selos distintos ele pode produzir?",
+      "alternativas": [
+        "250",
+        "405",
+        "450",
+        "500",
+        "550"
+      ],
+      "correta": 3,
+      "resolucao": "5 vogais × 10 × 10 = 500 selos distintos."
+    }
+  ],
+  "nivel": "Fácil",
+  "acertos_para_avancar": 1
+}

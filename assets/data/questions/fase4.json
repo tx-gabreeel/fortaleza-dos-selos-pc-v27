@@ -1,0 +1,233 @@
+{
+  "fase": 4,
+  "tema": "Contagem com Restrições",
+  "questoes": [
+    {
+      "id": "F4_Q01",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "De um grupo de 5 guerreiros e 4 magos, deve-se formar uma equipe de 3 pessoas com exatamente 2 guerreiros e 1 mago. Quantas equipes são possíveis?",
+      "alternativas": [
+        "20",
+        "30",
+        "40",
+        "60",
+        "80"
+      ],
+      "correta": 2,
+      "resolucao": "Escolher 2 guerreiros: C(5,2) = 10. Escolher 1 mago: C(4,1) = 4. Total: 10 × 4 = 40 equipes."
+    },
+    {
+      "id": "F4_Q02",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "Quantos anagramas da palavra SELVA mantêm as vogais E e A sempre juntas (em qualquer ordem)?",
+      "alternativas": [
+        "24",
+        "36",
+        "48",
+        "60",
+        "120"
+      ],
+      "correta": 2,
+      "resolucao": "Bloco [EA] + S, L, V = 4 elementos -> 4! = 24. Como EA ou AE trocam entre si (2!), temos 24 × 2 = 48."
+    },
+    {
+      "id": "F4_Q03",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "De um grupo de 6 arqueiros, Kael e Lyra são rivais e não podem estar juntos na mesma patrulha de 3 pessoas. Quantas patrulhas válidas existem?",
+      "alternativas": [
+        "12",
+        "16",
+        "18",
+        "20",
+        "24"
+      ],
+      "correta": 1,
+      "resolucao": "Total sem restrição: C(6,3) = 20. Patrulhas com ambos juntos: C(4,1) = 4. Válidas: 20 - 4 = 16."
+    },
+    {
+      "id": "F4_Q04",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "Quantos números ímpares de 3 algarismos distintos podem ser formados usando os dígitos {0, 1, 2, 3, 4}?",
+      "alternativas": [
+        "18",
+        "24",
+        "27",
+        "30",
+        "36"
+      ],
+      "correta": 0,
+      "resolucao": "Unidade ímpar ({1, 3}: 2 opções). Centena não pode ser 0 (restam 3 opções). Dezena (inclui 0): 3 opções. Total: 3 × 3 × 2 = 18."
+    },
+    {
+      "id": "F4_Q05",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "De quantas maneiras 5 pessoas (Ana, Bruno, Caio, Duda e Eva) podem ficar em fila de modo que Ana e Bruno fiquem sempre juntos?",
+      "alternativas": [
+        "24",
+        "36",
+        "48",
+        "60",
+        "96"
+      ],
+      "correta": 2,
+      "resolucao": "Considerando [AB] como 1 bloco: 4! × 2! = 24 × 2 = 48 filas."
+    },
+    {
+      "id": "F4_Q06",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "Uma comissão de 4 membros será escolhida entre 4 homens e 3 mulheres, devendo conter pelo menos 2 mulheres. Quantas comissões podem ser formadas?",
+      "alternativas": [
+        "18",
+        "22",
+        "25",
+        "30",
+        "35"
+      ],
+      "correta": 1,
+      "resolucao": "2M e 2H: C(3,2)×C(4,2) = 3×6 = 18. 3M e 1H: C(3,3)×C(4,1) = 1×4 = 4. Total: 18 + 4 = 22."
+    },
+    {
+      "id": "F4_Q07",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "Quantos anagramas da palavra FORJA não começam pela letra F?",
+      "alternativas": [
+        "24",
+        "48",
+        "72",
+        "96",
+        "120"
+      ],
+      "correta": 3,
+      "resolucao": "Total: 5! = 120. Começam com F: 4! = 24. Não começam com F: 120 - 24 = 96."
+    },
+    {
+      "id": "F4_Q08",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "Quantos números pares de 3 algarismos distintos podem ser formados com {0, 1, 2, 3, 4}?",
+      "alternativas": [
+        "24",
+        "27",
+        "30",
+        "36",
+        "48"
+      ],
+      "correta": 2,
+      "resolucao": "Termina em 0: 4 × 3 × 1 = 12. Termina em 2 ou 4 (2 opções, centena != 0): 3 × 3 × 2 = 18. Total: 12 + 18 = 30."
+    },
+    {
+      "id": "F4_Q09",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "De um grupo de 5 alquimistas e 3 curandeiros, quantos trios podem ser formados contendo pelo menos 1 curandeiro?",
+      "alternativas": [
+        "36",
+        "42",
+        "46",
+        "50",
+        "56"
+      ],
+      "correta": 2,
+      "resolucao": "Total de trios: C(8,3) = 56. Trios sem nenhum curandeiro (só alquimistas): C(5,3) = 10. Total: 56 - 10 = 46."
+    },
+    {
+      "id": "F4_Q10",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "De quantos modos 4 livros distintos de Matemática e 2 livros distintos de História podem ser enfileirados se os 2 de História devem ficar juntos?",
+      "alternativas": [
+        "48",
+        "96",
+        "120",
+        "240",
+        "480"
+      ],
+      "correta": 3,
+      "resolucao": "Bloco [H1 H2] + 4 livros = 5 elementos -> 5! × 2! = 120 × 2 = 240 modos."
+    },
+    {
+      "id": "F4_Q11",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "Quantos anagramas da palavra PEDRA têm as consoantes P, D e R juntas em qualquer ordem?",
+      "alternativas": [
+        "12",
+        "24",
+        "36",
+        "48",
+        "72"
+      ],
+      "correta": 2,
+      "resolucao": "Bloco [PDR] + E, A = 3 elementos -> 3! × 3! = 6 × 6 = 36 anagramas."
+    },
+    {
+      "id": "F4_Q12",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "Uma senha de 4 dígitos distintos é formada com {1, 2, 3, 4, 5}, devendo começar por um número par. Quantas senhas existem?",
+      "alternativas": [
+        "24",
+        "36",
+        "48",
+        "60",
+        "72"
+      ],
+      "correta": 2,
+      "resolucao": "1º dígito par ({2, 4}: 2 opções). Restam 4 × 3 × 2 para os outros dígitos: 2 × 24 = 48 senhas."
+    },
+    {
+      "id": "F4_Q13",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "De 7 guardas, 2 são capitães. Quantas equipes de 4 guardas podem ser formadas incluindo obrigatoriamente os 2 capitães?",
+      "alternativas": [
+        "10",
+        "15",
+        "20",
+        "21",
+        "35"
+      ],
+      "correta": 0,
+      "resolucao": "Com os 2 capitães já fixos, escolhemos 2 entre os 5 guardas restantes: C(5,2) = 10 equipes."
+    },
+    {
+      "id": "F4_Q14",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "Quantos números de 3 algarismos distintos maiores que 500 podem ser formados com {2, 3, 5, 6, 8}?",
+      "alternativas": [
+        "18",
+        "24",
+        "30",
+        "36",
+        "48"
+      ],
+      "correta": 3,
+      "resolucao": "A centena deve ser 5, 6 ou 8 (3 opções). Restam 4 e 3 opções: 3 × 4 × 3 = 36 números."
+    },
+    {
+      "id": "F4_Q15",
+      "fase": 4,
+      "tema": "Contagem com Restrições",
+      "enunciado": "De quantas maneiras 5 amigos podem se sentar em um banco de 5 lugares de modo que dois amigos específicos não fiquem lado a lado?",
+      "alternativas": [
+        "48",
+        "60",
+        "72",
+        "84",
+        "96"
+      ],
+      "correta": 2,
+      "resolucao": "Total: 5! = 120. Juntos: 4! × 2! = 48. Separados: 120 - 48 = 72 maneiras."
+    }
+  ],
+  "nivel": "Avançado",
+  "acertos_para_avancar": 3
+}

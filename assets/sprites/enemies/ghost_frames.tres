@@ -1,0 +1,1190 @@
+[gd_resource type="SpriteFrames" load_steps=249 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_idle_0.png" id="1_ghost_east_idle_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_idle_1.png" id="2_ghost_east_idle_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_idle_2.png" id="3_ghost_east_idle_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_idle_3.png" id="4_ghost_east_idle_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_idle_4.png" id="5_ghost_east_idle_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_idle_5.png" id="6_ghost_east_idle_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_idle_6.png" id="7_ghost_east_idle_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_idle_7.png" id="8_ghost_east_idle_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_walk_0.png" id="9_ghost_east_walk_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_walk_1.png" id="10_ghost_east_walk_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_walk_2.png" id="11_ghost_east_walk_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_walk_3.png" id="12_ghost_east_walk_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_walk_4.png" id="13_ghost_east_walk_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_walk_5.png" id="14_ghost_east_walk_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_walk_6.png" id="15_ghost_east_walk_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_walk_7.png" id="16_ghost_east_walk_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_attack_0.png" id="17_ghost_east_attack_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_attack_1.png" id="18_ghost_east_attack_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_attack_2.png" id="19_ghost_east_attack_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_attack_3.png" id="20_ghost_east_attack_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_attack_4.png" id="21_ghost_east_attack_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_attack_5.png" id="22_ghost_east_attack_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_attack_6.png" id="23_ghost_east_attack_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_attack_7.png" id="24_ghost_east_attack_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_attack_8.png" id="25_ghost_east_attack_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_attack_9.png" id="26_ghost_east_attack_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_attack_10.png" id="27_ghost_east_attack_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_regen_0.png" id="28_ghost_east_regen_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_regen_1.png" id="29_ghost_east_regen_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_regen_2.png" id="30_ghost_east_regen_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_east_regen_3.png" id="31_ghost_east_regen_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_idle_0.png" id="32_ghost_south_east_idle_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_idle_1.png" id="33_ghost_south_east_idle_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_idle_2.png" id="34_ghost_south_east_idle_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_idle_3.png" id="35_ghost_south_east_idle_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_idle_4.png" id="36_ghost_south_east_idle_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_idle_5.png" id="37_ghost_south_east_idle_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_idle_6.png" id="38_ghost_south_east_idle_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_idle_7.png" id="39_ghost_south_east_idle_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_walk_0.png" id="40_ghost_south_east_walk_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_walk_1.png" id="41_ghost_south_east_walk_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_walk_2.png" id="42_ghost_south_east_walk_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_walk_3.png" id="43_ghost_south_east_walk_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_walk_4.png" id="44_ghost_south_east_walk_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_walk_5.png" id="45_ghost_south_east_walk_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_walk_6.png" id="46_ghost_south_east_walk_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_walk_7.png" id="47_ghost_south_east_walk_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_attack_0.png" id="48_ghost_south_east_attack_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_attack_1.png" id="49_ghost_south_east_attack_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_attack_2.png" id="50_ghost_south_east_attack_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_attack_3.png" id="51_ghost_south_east_attack_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_attack_4.png" id="52_ghost_south_east_attack_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_attack_5.png" id="53_ghost_south_east_attack_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_attack_6.png" id="54_ghost_south_east_attack_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_attack_7.png" id="55_ghost_south_east_attack_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_attack_8.png" id="56_ghost_south_east_attack_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_attack_9.png" id="57_ghost_south_east_attack_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_attack_10.png" id="58_ghost_south_east_attack_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_regen_0.png" id="59_ghost_south_east_regen_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_regen_1.png" id="60_ghost_south_east_regen_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_regen_2.png" id="61_ghost_south_east_regen_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_east_regen_3.png" id="62_ghost_south_east_regen_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_idle_0.png" id="63_ghost_south_idle_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_idle_1.png" id="64_ghost_south_idle_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_idle_2.png" id="65_ghost_south_idle_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_idle_3.png" id="66_ghost_south_idle_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_idle_4.png" id="67_ghost_south_idle_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_idle_5.png" id="68_ghost_south_idle_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_idle_6.png" id="69_ghost_south_idle_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_idle_7.png" id="70_ghost_south_idle_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_walk_0.png" id="71_ghost_south_walk_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_walk_1.png" id="72_ghost_south_walk_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_walk_2.png" id="73_ghost_south_walk_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_walk_3.png" id="74_ghost_south_walk_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_walk_4.png" id="75_ghost_south_walk_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_walk_5.png" id="76_ghost_south_walk_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_walk_6.png" id="77_ghost_south_walk_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_walk_7.png" id="78_ghost_south_walk_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_attack_0.png" id="79_ghost_south_attack_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_attack_1.png" id="80_ghost_south_attack_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_attack_2.png" id="81_ghost_south_attack_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_attack_3.png" id="82_ghost_south_attack_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_attack_4.png" id="83_ghost_south_attack_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_attack_5.png" id="84_ghost_south_attack_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_attack_6.png" id="85_ghost_south_attack_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_attack_7.png" id="86_ghost_south_attack_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_attack_8.png" id="87_ghost_south_attack_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_attack_9.png" id="88_ghost_south_attack_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_attack_10.png" id="89_ghost_south_attack_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_regen_0.png" id="90_ghost_south_regen_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_regen_1.png" id="91_ghost_south_regen_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_regen_2.png" id="92_ghost_south_regen_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_regen_3.png" id="93_ghost_south_regen_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_idle_0.png" id="94_ghost_south_west_idle_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_idle_1.png" id="95_ghost_south_west_idle_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_idle_2.png" id="96_ghost_south_west_idle_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_idle_3.png" id="97_ghost_south_west_idle_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_idle_4.png" id="98_ghost_south_west_idle_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_idle_5.png" id="99_ghost_south_west_idle_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_idle_6.png" id="100_ghost_south_west_idle_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_idle_7.png" id="101_ghost_south_west_idle_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_walk_0.png" id="102_ghost_south_west_walk_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_walk_1.png" id="103_ghost_south_west_walk_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_walk_2.png" id="104_ghost_south_west_walk_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_walk_3.png" id="105_ghost_south_west_walk_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_walk_4.png" id="106_ghost_south_west_walk_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_walk_5.png" id="107_ghost_south_west_walk_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_walk_6.png" id="108_ghost_south_west_walk_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_walk_7.png" id="109_ghost_south_west_walk_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_attack_0.png" id="110_ghost_south_west_attack_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_attack_1.png" id="111_ghost_south_west_attack_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_attack_2.png" id="112_ghost_south_west_attack_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_attack_3.png" id="113_ghost_south_west_attack_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_attack_4.png" id="114_ghost_south_west_attack_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_attack_5.png" id="115_ghost_south_west_attack_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_attack_6.png" id="116_ghost_south_west_attack_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_attack_7.png" id="117_ghost_south_west_attack_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_attack_8.png" id="118_ghost_south_west_attack_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_attack_9.png" id="119_ghost_south_west_attack_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_attack_10.png" id="120_ghost_south_west_attack_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_regen_0.png" id="121_ghost_south_west_regen_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_regen_1.png" id="122_ghost_south_west_regen_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_regen_2.png" id="123_ghost_south_west_regen_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_south_west_regen_3.png" id="124_ghost_south_west_regen_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_idle_0.png" id="125_ghost_west_idle_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_idle_1.png" id="126_ghost_west_idle_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_idle_2.png" id="127_ghost_west_idle_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_idle_3.png" id="128_ghost_west_idle_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_idle_4.png" id="129_ghost_west_idle_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_idle_5.png" id="130_ghost_west_idle_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_idle_6.png" id="131_ghost_west_idle_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_idle_7.png" id="132_ghost_west_idle_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_walk_0.png" id="133_ghost_west_walk_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_walk_1.png" id="134_ghost_west_walk_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_walk_2.png" id="135_ghost_west_walk_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_walk_3.png" id="136_ghost_west_walk_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_walk_4.png" id="137_ghost_west_walk_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_walk_5.png" id="138_ghost_west_walk_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_walk_6.png" id="139_ghost_west_walk_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_walk_7.png" id="140_ghost_west_walk_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_attack_0.png" id="141_ghost_west_attack_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_attack_1.png" id="142_ghost_west_attack_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_attack_2.png" id="143_ghost_west_attack_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_attack_3.png" id="144_ghost_west_attack_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_attack_4.png" id="145_ghost_west_attack_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_attack_5.png" id="146_ghost_west_attack_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_attack_6.png" id="147_ghost_west_attack_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_attack_7.png" id="148_ghost_west_attack_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_attack_8.png" id="149_ghost_west_attack_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_attack_9.png" id="150_ghost_west_attack_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_attack_10.png" id="151_ghost_west_attack_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_regen_0.png" id="152_ghost_west_regen_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_regen_1.png" id="153_ghost_west_regen_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_regen_2.png" id="154_ghost_west_regen_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_west_regen_3.png" id="155_ghost_west_regen_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_idle_0.png" id="156_ghost_north_west_idle_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_idle_1.png" id="157_ghost_north_west_idle_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_idle_2.png" id="158_ghost_north_west_idle_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_idle_3.png" id="159_ghost_north_west_idle_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_idle_4.png" id="160_ghost_north_west_idle_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_idle_5.png" id="161_ghost_north_west_idle_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_idle_6.png" id="162_ghost_north_west_idle_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_idle_7.png" id="163_ghost_north_west_idle_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_walk_0.png" id="164_ghost_north_west_walk_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_walk_1.png" id="165_ghost_north_west_walk_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_walk_2.png" id="166_ghost_north_west_walk_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_walk_3.png" id="167_ghost_north_west_walk_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_walk_4.png" id="168_ghost_north_west_walk_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_walk_5.png" id="169_ghost_north_west_walk_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_walk_6.png" id="170_ghost_north_west_walk_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_walk_7.png" id="171_ghost_north_west_walk_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_attack_0.png" id="172_ghost_north_west_attack_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_attack_1.png" id="173_ghost_north_west_attack_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_attack_2.png" id="174_ghost_north_west_attack_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_attack_3.png" id="175_ghost_north_west_attack_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_attack_4.png" id="176_ghost_north_west_attack_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_attack_5.png" id="177_ghost_north_west_attack_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_attack_6.png" id="178_ghost_north_west_attack_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_attack_7.png" id="179_ghost_north_west_attack_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_attack_8.png" id="180_ghost_north_west_attack_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_attack_9.png" id="181_ghost_north_west_attack_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_attack_10.png" id="182_ghost_north_west_attack_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_regen_0.png" id="183_ghost_north_west_regen_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_regen_1.png" id="184_ghost_north_west_regen_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_regen_2.png" id="185_ghost_north_west_regen_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_west_regen_3.png" id="186_ghost_north_west_regen_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_idle_0.png" id="187_ghost_north_idle_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_idle_1.png" id="188_ghost_north_idle_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_idle_2.png" id="189_ghost_north_idle_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_idle_3.png" id="190_ghost_north_idle_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_idle_4.png" id="191_ghost_north_idle_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_idle_5.png" id="192_ghost_north_idle_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_idle_6.png" id="193_ghost_north_idle_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_idle_7.png" id="194_ghost_north_idle_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_walk_0.png" id="195_ghost_north_walk_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_walk_1.png" id="196_ghost_north_walk_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_walk_2.png" id="197_ghost_north_walk_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_walk_3.png" id="198_ghost_north_walk_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_walk_4.png" id="199_ghost_north_walk_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_walk_5.png" id="200_ghost_north_walk_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_walk_6.png" id="201_ghost_north_walk_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_walk_7.png" id="202_ghost_north_walk_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_attack_0.png" id="203_ghost_north_attack_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_attack_1.png" id="204_ghost_north_attack_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_attack_2.png" id="205_ghost_north_attack_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_attack_3.png" id="206_ghost_north_attack_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_attack_4.png" id="207_ghost_north_attack_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_attack_5.png" id="208_ghost_north_attack_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_attack_6.png" id="209_ghost_north_attack_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_attack_7.png" id="210_ghost_north_attack_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_attack_8.png" id="211_ghost_north_attack_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_attack_9.png" id="212_ghost_north_attack_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_attack_10.png" id="213_ghost_north_attack_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_regen_0.png" id="214_ghost_north_regen_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_regen_1.png" id="215_ghost_north_regen_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_regen_2.png" id="216_ghost_north_regen_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_regen_3.png" id="217_ghost_north_regen_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_idle_0.png" id="218_ghost_north_east_idle_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_idle_1.png" id="219_ghost_north_east_idle_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_idle_2.png" id="220_ghost_north_east_idle_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_idle_3.png" id="221_ghost_north_east_idle_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_idle_4.png" id="222_ghost_north_east_idle_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_idle_5.png" id="223_ghost_north_east_idle_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_idle_6.png" id="224_ghost_north_east_idle_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_idle_7.png" id="225_ghost_north_east_idle_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_walk_0.png" id="226_ghost_north_east_walk_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_walk_1.png" id="227_ghost_north_east_walk_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_walk_2.png" id="228_ghost_north_east_walk_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_walk_3.png" id="229_ghost_north_east_walk_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_walk_4.png" id="230_ghost_north_east_walk_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_walk_5.png" id="231_ghost_north_east_walk_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_walk_6.png" id="232_ghost_north_east_walk_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_walk_7.png" id="233_ghost_north_east_walk_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_attack_0.png" id="234_ghost_north_east_attack_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_attack_1.png" id="235_ghost_north_east_attack_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_attack_2.png" id="236_ghost_north_east_attack_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_attack_3.png" id="237_ghost_north_east_attack_3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_attack_4.png" id="238_ghost_north_east_attack_4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_attack_5.png" id="239_ghost_north_east_attack_5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_attack_6.png" id="240_ghost_north_east_attack_6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_attack_7.png" id="241_ghost_north_east_attack_7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_attack_8.png" id="242_ghost_north_east_attack_8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_attack_9.png" id="243_ghost_north_east_attack_9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_attack_10.png" id="244_ghost_north_east_attack_10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_regen_0.png" id="245_ghost_north_east_regen_0"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_regen_1.png" id="246_ghost_north_east_regen_1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_regen_2.png" id="247_ghost_north_east_regen_2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/enemies/ghost_north_east_regen_3.png" id="248_ghost_north_east_regen_3"]
+
+[resource]
+animations = [
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ghost_east_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ghost_east_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ghost_east_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ghost_east_idle_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ghost_east_idle_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ghost_east_idle_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ghost_east_idle_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ghost_east_idle_7")
+}],
+"loop": true,
+"name": &"idle_east",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_ghost_east_walk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ghost_east_walk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ghost_east_walk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ghost_east_walk_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ghost_east_walk_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ghost_east_walk_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ghost_east_walk_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ghost_east_walk_7")
+}],
+"loop": true,
+"name": &"walk_east",
+"speed": 11.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_ghost_east_attack_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_ghost_east_attack_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ghost_east_attack_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ghost_east_attack_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_ghost_east_attack_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ghost_east_attack_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_ghost_east_attack_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_ghost_east_attack_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ghost_east_attack_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_ghost_east_attack_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ghost_east_attack_10")
+}],
+"loop": false,
+"name": &"attack_east",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_ghost_east_regen_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_ghost_east_regen_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_ghost_east_regen_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_ghost_east_regen_3")
+}],
+"loop": false,
+"name": &"regen_east",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_ghost_south_east_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ghost_south_east_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_ghost_south_east_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_ghost_south_east_idle_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_ghost_south_east_idle_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_ghost_south_east_idle_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_ghost_south_east_idle_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_ghost_south_east_idle_7")
+}],
+"loop": true,
+"name": &"idle_south_east",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("40_ghost_south_east_walk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_ghost_south_east_walk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_ghost_south_east_walk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_ghost_south_east_walk_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_ghost_south_east_walk_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_ghost_south_east_walk_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_ghost_south_east_walk_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_ghost_south_east_walk_7")
+}],
+"loop": true,
+"name": &"walk_south_east",
+"speed": 11.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("48_ghost_south_east_attack_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_ghost_south_east_attack_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_ghost_south_east_attack_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_ghost_south_east_attack_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_ghost_south_east_attack_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_ghost_south_east_attack_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_ghost_south_east_attack_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_ghost_south_east_attack_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_ghost_south_east_attack_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_ghost_south_east_attack_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_ghost_south_east_attack_10")
+}],
+"loop": false,
+"name": &"attack_south_east",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("59_ghost_south_east_regen_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_ghost_south_east_regen_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_ghost_south_east_regen_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_ghost_south_east_regen_3")
+}],
+"loop": false,
+"name": &"regen_south_east",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("63_ghost_south_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_ghost_south_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_ghost_south_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_ghost_south_idle_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_ghost_south_idle_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_ghost_south_idle_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_ghost_south_idle_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_ghost_south_idle_7")
+}],
+"loop": true,
+"name": &"idle_south",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("71_ghost_south_walk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_ghost_south_walk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_ghost_south_walk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_ghost_south_walk_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_ghost_south_walk_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_ghost_south_walk_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_ghost_south_walk_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_ghost_south_walk_7")
+}],
+"loop": true,
+"name": &"walk_south",
+"speed": 11.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("79_ghost_south_attack_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_ghost_south_attack_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_ghost_south_attack_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_ghost_south_attack_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_ghost_south_attack_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_ghost_south_attack_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_ghost_south_attack_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_ghost_south_attack_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_ghost_south_attack_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_ghost_south_attack_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_ghost_south_attack_10")
+}],
+"loop": false,
+"name": &"attack_south",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("90_ghost_south_regen_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_ghost_south_regen_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_ghost_south_regen_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_ghost_south_regen_3")
+}],
+"loop": false,
+"name": &"regen_south",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("94_ghost_south_west_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_ghost_south_west_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_ghost_south_west_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_ghost_south_west_idle_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_ghost_south_west_idle_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_ghost_south_west_idle_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_ghost_south_west_idle_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_ghost_south_west_idle_7")
+}],
+"loop": true,
+"name": &"idle_south_west",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("102_ghost_south_west_walk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_ghost_south_west_walk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_ghost_south_west_walk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_ghost_south_west_walk_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_ghost_south_west_walk_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_ghost_south_west_walk_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_ghost_south_west_walk_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_ghost_south_west_walk_7")
+}],
+"loop": true,
+"name": &"walk_south_west",
+"speed": 11.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("110_ghost_south_west_attack_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_ghost_south_west_attack_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_ghost_south_west_attack_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_ghost_south_west_attack_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_ghost_south_west_attack_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_ghost_south_west_attack_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_ghost_south_west_attack_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_ghost_south_west_attack_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_ghost_south_west_attack_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119_ghost_south_west_attack_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120_ghost_south_west_attack_10")
+}],
+"loop": false,
+"name": &"attack_south_west",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("121_ghost_south_west_regen_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_ghost_south_west_regen_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_ghost_south_west_regen_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_ghost_south_west_regen_3")
+}],
+"loop": false,
+"name": &"regen_south_west",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("125_ghost_west_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126_ghost_west_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_ghost_west_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_ghost_west_idle_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("129_ghost_west_idle_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("130_ghost_west_idle_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131_ghost_west_idle_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("132_ghost_west_idle_7")
+}],
+"loop": true,
+"name": &"idle_west",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("133_ghost_west_walk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("134_ghost_west_walk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("135_ghost_west_walk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("136_ghost_west_walk_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("137_ghost_west_walk_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("138_ghost_west_walk_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("139_ghost_west_walk_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140_ghost_west_walk_7")
+}],
+"loop": true,
+"name": &"walk_west",
+"speed": 11.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("141_ghost_west_attack_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("142_ghost_west_attack_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("143_ghost_west_attack_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("144_ghost_west_attack_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("145_ghost_west_attack_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("146_ghost_west_attack_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("147_ghost_west_attack_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("148_ghost_west_attack_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("149_ghost_west_attack_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("150_ghost_west_attack_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("151_ghost_west_attack_10")
+}],
+"loop": false,
+"name": &"attack_west",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("152_ghost_west_regen_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("153_ghost_west_regen_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("154_ghost_west_regen_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("155_ghost_west_regen_3")
+}],
+"loop": false,
+"name": &"regen_west",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("156_ghost_north_west_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("157_ghost_north_west_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("158_ghost_north_west_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("159_ghost_north_west_idle_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("160_ghost_north_west_idle_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("161_ghost_north_west_idle_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("162_ghost_north_west_idle_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("163_ghost_north_west_idle_7")
+}],
+"loop": true,
+"name": &"idle_north_west",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("164_ghost_north_west_walk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("165_ghost_north_west_walk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("166_ghost_north_west_walk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("167_ghost_north_west_walk_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("168_ghost_north_west_walk_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("169_ghost_north_west_walk_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("170_ghost_north_west_walk_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("171_ghost_north_west_walk_7")
+}],
+"loop": true,
+"name": &"walk_north_west",
+"speed": 11.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("172_ghost_north_west_attack_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("173_ghost_north_west_attack_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("174_ghost_north_west_attack_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("175_ghost_north_west_attack_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("176_ghost_north_west_attack_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("177_ghost_north_west_attack_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("178_ghost_north_west_attack_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("179_ghost_north_west_attack_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("180_ghost_north_west_attack_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("181_ghost_north_west_attack_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("182_ghost_north_west_attack_10")
+}],
+"loop": false,
+"name": &"attack_north_west",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("183_ghost_north_west_regen_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("184_ghost_north_west_regen_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("185_ghost_north_west_regen_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("186_ghost_north_west_regen_3")
+}],
+"loop": false,
+"name": &"regen_north_west",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("187_ghost_north_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("188_ghost_north_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("189_ghost_north_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("190_ghost_north_idle_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("191_ghost_north_idle_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("192_ghost_north_idle_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("193_ghost_north_idle_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("194_ghost_north_idle_7")
+}],
+"loop": true,
+"name": &"idle_north",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("195_ghost_north_walk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("196_ghost_north_walk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("197_ghost_north_walk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("198_ghost_north_walk_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("199_ghost_north_walk_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("200_ghost_north_walk_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("201_ghost_north_walk_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("202_ghost_north_walk_7")
+}],
+"loop": true,
+"name": &"walk_north",
+"speed": 11.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("203_ghost_north_attack_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("204_ghost_north_attack_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("205_ghost_north_attack_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("206_ghost_north_attack_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("207_ghost_north_attack_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("208_ghost_north_attack_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("209_ghost_north_attack_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("210_ghost_north_attack_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("211_ghost_north_attack_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("212_ghost_north_attack_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("213_ghost_north_attack_10")
+}],
+"loop": false,
+"name": &"attack_north",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("214_ghost_north_regen_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("215_ghost_north_regen_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("216_ghost_north_regen_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("217_ghost_north_regen_3")
+}],
+"loop": false,
+"name": &"regen_north",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("218_ghost_north_east_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("219_ghost_north_east_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("220_ghost_north_east_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("221_ghost_north_east_idle_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("222_ghost_north_east_idle_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("223_ghost_north_east_idle_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("224_ghost_north_east_idle_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("225_ghost_north_east_idle_7")
+}],
+"loop": true,
+"name": &"idle_north_east",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("226_ghost_north_east_walk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("227_ghost_north_east_walk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("228_ghost_north_east_walk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("229_ghost_north_east_walk_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("230_ghost_north_east_walk_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("231_ghost_north_east_walk_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("232_ghost_north_east_walk_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("233_ghost_north_east_walk_7")
+}],
+"loop": true,
+"name": &"walk_north_east",
+"speed": 11.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("234_ghost_north_east_attack_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("235_ghost_north_east_attack_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("236_ghost_north_east_attack_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("237_ghost_north_east_attack_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("238_ghost_north_east_attack_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("239_ghost_north_east_attack_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("240_ghost_north_east_attack_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("241_ghost_north_east_attack_7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("242_ghost_north_east_attack_8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("243_ghost_north_east_attack_9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("244_ghost_north_east_attack_10")
+}],
+"loop": false,
+"name": &"attack_north_east",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("245_ghost_north_east_regen_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("246_ghost_north_east_regen_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("247_ghost_north_east_regen_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("248_ghost_north_east_regen_3")
+}],
+"loop": false,
+"name": &"regen_north_east",
+"speed": 6.0
+}
+]

@@ -1,0 +1,19 @@
+FORTALEZA DOS SELOS — VALIDAÇÃO V27
+
+Correções incluídas:
+- Tela de derrota no CanvasLayer 50, acima dos modais 20/22.
+- Botões da tela final em PROCESS_MODE_ALWAYS e foco após abertura.
+- Fechamento automático dos modais de pergunta e bênção em game_over.
+- Player bloqueia input, movimento e novos golpes quando run_finished.
+- Wall patch sem contorno colorido; alvenaria neutra continua fechando passagens sem vizinho.
+
+Validações estáticas executadas:
+- tools/validate_questions.py: 15 questões em cada um dos 5 bancos; sucesso.
+- tools/validate_delivery.py: 14 verificações informativas; 0 erros.
+- Caminhos res://, cenas principais, autoloads e recursos de áudio verificados.
+- Integridade do ZIP verificada após criação.
+
+Limitação:
+Não foi possível executar a cena no Godot neste ambiente. Portanto, esta validação não
+substitui o teste de runtime no editor nem o teste da nova exportação Web no navegador.
+Após extrair V27, executar EXPORTAR_WEB.bat e depois ABRIR_JOGO_WEB.bat.

@@ -1,0 +1,233 @@
+{
+  "fase": 3,
+  "tema": "Arranjo e Combinação",
+  "questoes": [
+    {
+      "id": "F3_Q01",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Em um torneio com 8 arqueiros, de quantas maneiras distintas podemos formar o pódio com 1º, 2º e 3º lugares?",
+      "alternativas": [
+        "56",
+        "168",
+        "336",
+        "512",
+        "672"
+      ],
+      "correta": 2,
+      "resolucao": "A ordem importa (Arranjo): A(8,3) = 8 × 7 × 6 = 336 pódios."
+    },
+    {
+      "id": "F3_Q02",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "De um grupo de 7 magos, uma comissão de 3 magos será escolhida para explorar as catacumbas. Quantas comissões distintas podem ser formadas?",
+      "alternativas": [
+        "21",
+        "35",
+        "70",
+        "105",
+        "210"
+      ],
+      "correta": 1,
+      "resolucao": "A ordem não importa (Combinação): C(7,3) = (7 × 6 × 5) / 6 = 35 comissões."
+    },
+    {
+      "id": "F3_Q03",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Uma guilda tem 6 guerreiros e precisa eleger um Capitão e um Tenente (pessoas distintas). De quantos modos isso pode ser feito?",
+      "alternativas": [
+        "12",
+        "15",
+        "30",
+        "36",
+        "60"
+      ],
+      "correta": 2,
+      "resolucao": "Cargos distintos -> Arranjo: A(6,2) = 6 × 5 = 30 modos."
+    },
+    {
+      "id": "F3_Q04",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Em uma mesa há 6 tipos de poções diferentes. Um alquimista quer escolher 2 poções para guardar na bolsa. Quantas duplas diferentes ele pode escolher?",
+      "alternativas": [
+        "12",
+        "15",
+        "20",
+        "30",
+        "36"
+      ],
+      "correta": 1,
+      "resolucao": "Combinação simples: C(6,2) = (6 × 5) / 2 = 15 duplas."
+    },
+    {
+      "id": "F3_Q05",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Sobre uma circunferência são marcados 6 pontos distintos. Quantos triângulos diferentes podem ser formados com vértices nesses pontos?",
+      "alternativas": [
+        "12",
+        "15",
+        "20",
+        "30",
+        "60"
+      ],
+      "correta": 2,
+      "resolucao": "3 pontos não colineares definem 1 triângulo: C(6,3) = (6 × 5 × 4) / 6 = 20 triângulos."
+    },
+    {
+      "id": "F3_Q06",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Quantas senhas de 3 letras distintas podem ser criadas usando as 5 vogais {A, E, I, O, U}?",
+      "alternativas": [
+        "10",
+        "20",
+        "30",
+        "60",
+        "125"
+      ],
+      "correta": 3,
+      "resolucao": "A ordem importa: A(5,3) = 5 × 4 × 3 = 60 senhas."
+    },
+    {
+      "id": "F3_Q07",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Um conselho possui 8 membros. Quantas duplas de representantes podem ser enviadas à capital sem distinção de cargo?",
+      "alternativas": [
+        "16",
+        "28",
+        "36",
+        "56",
+        "64"
+      ],
+      "correta": 1,
+      "resolucao": "Combinação: C(8,2) = (8 × 7) / 2 = 28 duplas."
+    },
+    {
+      "id": "F3_Q08",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Em uma sala há 5 runas distintas. De quantas maneiras um aprendiz pode ativar 3 delas em sequência ordenada?",
+      "alternativas": [
+        "10",
+        "15",
+        "30",
+        "60",
+        "125"
+      ],
+      "correta": 3,
+      "resolucao": "Sequência ordenada -> Arranjo: A(5,3) = 5 × 4 × 3 = 60 maneiras."
+    },
+    {
+      "id": "F3_Q09",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "De um baralho especial com 10 cartas rúnicas, um jogador compra uma mão de 3 cartas. Quantas mãos diferentes são possíveis?",
+      "alternativas": [
+        "30",
+        "60",
+        "120",
+        "240",
+        "720"
+      ],
+      "correta": 2,
+      "resolucao": "Combinação: C(10,3) = (10 × 9 × 8) / 6 = 120 mãos."
+    },
+    {
+      "id": "F3_Q10",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Quantos segmentos de reta distintos podem ser traçados ligando 9 pontos sobre uma circunferência dois a dois?",
+      "alternativas": [
+        "18",
+        "36",
+        "45",
+        "72",
+        "81"
+      ],
+      "correta": 1,
+      "resolucao": "Cada par de pontos define 1 segmento: C(9,2) = (9 × 8) / 2 = 36 segmentos."
+    },
+    {
+      "id": "F3_Q11",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Um baú contém 6 gemas diferentes. De quantas formas podemos escolher 4 dessas gemas para engastar em um escudo?",
+      "alternativas": [
+        "10",
+        "15",
+        "20",
+        "24",
+        "30"
+      ],
+      "correta": 1,
+      "resolucao": "C(6,4) = C(6,2) = (6 × 5) / 2 = 15 formas."
+    },
+    {
+      "id": "F3_Q12",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Numa corrida de 7 cavalos, quantas classificações diferentes existem para o 1º e o 2º lugares?",
+      "alternativas": [
+        "14",
+        "21",
+        "35",
+        "42",
+        "49"
+      ],
+      "correta": 3,
+      "resolucao": "Arranjo: A(7,2) = 7 × 6 = 42 classificações."
+    },
+    {
+      "id": "F3_Q13",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Uma equipe de 4 exploradores será formada a partir de 6 voluntários. Quantas equipes diferentes podem ser montadas?",
+      "alternativas": [
+        "10",
+        "15",
+        "20",
+        "24",
+        "30"
+      ],
+      "correta": 1,
+      "resolucao": "C(6,4) = 15 equipes."
+    },
+    {
+      "id": "F3_Q14",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Quantos números de 2 algarismos distintos podem ser formados com os dígitos {1, 2, 3, 4, 5, 6, 7}?",
+      "alternativas": [
+        "21",
+        "35",
+        "42",
+        "49",
+        "56"
+      ],
+      "correta": 2,
+      "resolucao": "Arranjo: A(7,2) = 7 × 6 = 42 números."
+    },
+    {
+      "id": "F3_Q15",
+      "fase": 3,
+      "tema": "Arranjo e Combinação",
+      "enunciado": "Em uma reunião com 10 diplomatas, cada um aperta a mão de todos os outros uma única vez. Quantos apertos de mão ocorrem ao todo?",
+      "alternativas": [
+        "20",
+        "45",
+        "50",
+        "90",
+        "100"
+      ],
+      "correta": 1,
+      "resolucao": "Cada par de diplomatas dá 1 aperto de mão: C(10,2) = (10 × 9) / 2 = 45."
+    }
+  ],
+  "nivel": "Intermediário",
+  "acertos_para_avancar": 2
+}

@@ -1,0 +1,26 @@
+FORTALEZA DOS SELOS — V23
+Godot 4.3+
+
+1. RETÂNGULOS VERDES NAS PORTAS
+- As formas verdes mostradas durante a execução eram a visualização de depuração das CollisionShape2D dos sensores Area2D.
+- Os sensores continuam ativos e continuam detectando o Player.
+- A visualização foi tornada transparente no projeto; a cor de debug das quatro áreas de saída também foi zerada.
+- Nenhuma colisão/monitoramento foi desativada por essa mudança.
+
+2. COLISÃO DAS PAREDES
+- O fundo ilustrado ocupa as coordenadas aproximadas Y=90..626.
+- Os colisores das paredes superior e inferior foram reposicionados para acompanhar essa faixa.
+- Os vãos das portas norte e sul foram preservados.
+- As barreiras físicas norte/sul, sensores e molduras foram alinhados aos vãos visíveis.
+- Os pontos de entrada das portas norte/sul foram movidos para dentro da sala, sem ficar sobre a parede ou sobre o sensor de saída oposto.
+- Os antigos colisores dos quatro pilares do fundo anterior foram removidos, pois não existem visualmente nos cinco novos fundos.
+
+3. MANTIDO
+- Câmera estática no centro da sala.
+- Detecção e transição de salas.
+- Bloqueio de portas durante hordas.
+- Colisões físicas com as paredes externas.
+
+VALIDAÇÃO
+- ZIP será verificado por integridade e referências estáticas de recursos.
+- Este pacote não foi executado no Godot nesta máquina; faça a importação e o teste de movimento no editor local.

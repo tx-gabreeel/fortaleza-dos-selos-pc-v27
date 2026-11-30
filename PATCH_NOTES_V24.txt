@@ -1,0 +1,21 @@
+FORTALEZA DOS SELOS — V24
+Godot 4.3+
+
+ENCERRAMENTO DA CAMPANHA
+- A vitória acontece ao concluir os requisitos dos cinco andares (12 Selos no total) e entrar na escada final do Santuário.
+- A campanha recebe um estado campaign_completed para impedir sinais duplicados e impedir a geração acidental de um sexto andar.
+- A tela de epílogo apresenta um texto de conclusão, estatísticas da jornada e uma assinatura final de Kael, Guardião dos Selos.
+- A derrota possui texto próprio e permite reiniciar, voltar ao menu ou sair.
+- O mundo pausa durante a tela final; o CanvasLayer do HUD continua ativo para receber cliques.
+- O minimapa é ocultado enquanto a tela final estiver aberta.
+
+ARQUIVOS MODIFICADOS
+- src/autoload/math_engine.gd
+- src/gameplay/world/dungeon_room.gd
+- src/ui/hud.gd
+- src/scenes/hud.tscn
+- project.godot
+- README.md
+
+OBSERVAÇÃO
+A validação disponível neste ambiente é estática (recursos, caminhos e estrutura). O projeto deve ser aberto no Godot 4.3+ para validação de runtime.

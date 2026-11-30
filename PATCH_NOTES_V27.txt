@@ -1,0 +1,21 @@
+FORTALEZA DOS SELOS — HOTFIX V27
+
+Correções desta versão:
+1. Tela de derrota: HUD em CanvasLayer superior (layer 50), controles com PROCESS_MODE_ALWAYS,
+   foco do botão de reinício aplicado após a abertura do painel e fechamento dos modais de
+   pergunta/bênção ao receber game_over.
+2. Jogador: controles, movimento e dano ficam bloqueados assim que GameState.run_finished é true.
+3. Portas fechadas: wall_patch não desenha mais moldura baseada na cor primária do andar
+   (verde neon no primeiro andar). O patch permanece como alvenaria em tom neutro, mantendo
+   DoorBarriers, DoorExits e a detecção de transição intactos.
+
+Importante:
+- Esta é uma atualização do projeto-fonte. Para corrigir a versão HTML já exportada, execute
+  EXPORTAR_WEB.bat novamente e depois ABRIR_JOGO_WEB.bat.
+- A exportação Web final precisa ser testada no navegador. O pacote fonte não contém uma nova
+  exportação HTML porque este ambiente não dispõe do executável Godot 4.7.2 nem de seus templates.
+
+
+Atalho adicionado:
+- REEXPORTAR_E_ABRIR_WEB.bat: executa novamente a exportação Web e, se ela terminar
+  com sucesso, abre o servidor local para testar a build corrigida no navegador.

@@ -1,0 +1,16 @@
+FORTALEZA DOS SELOS — V25
+
+Correção visual das portas conectadas:
+- Removido o desenho manual feito por Porta.gd._draw(), que criava molduras
+  retangulares coloridas e arcos visíveis sobre as passagens.
+- Mantido o nó Porta.tscn como marcador de direção, sem desenho próprio.
+- Mantidos os sensores Area2D DoorExits e suas CollisionShape2D.
+- Mantida a lógica de troca de sala, bloqueio das portas durante hordas e
+  desenho wall_patch nas direções sem sala vizinha.
+
+Os sensores de DoorExits são nós separados das instâncias Porta.tscn. Por isso,
+remover o desenho de Porta.gd não desativa a detecção do jogador.
+
+Validação feita nesta entrega: inspeção dos scripts e cenas, existência dos
+recursos locais referenciados e integridade do arquivo ZIP. Não foi possível
+executar uma sessão de jogo no Godot neste ambiente.

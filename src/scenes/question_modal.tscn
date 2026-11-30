@@ -1,0 +1,76 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/ui/question_modal.gd" id="1_modal"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_scroll"]
+bg_color = Color(0.08, 0.11, 0.17, 0.96)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.85, 0.68, 0.25, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="QuestionModal" type="CanvasLayer"]
+layer = 20
+script = ExtResource("1_modal")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScrollPanel" type="PanelContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(780, 470)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_scroll")
+
+[node name="Margin" type="MarginContainer" parent="CenterContainer/ScrollPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 20
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer/ScrollPanel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TopicLabel" type="Label" parent="CenterContainer/ScrollPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.99, 0.85, 0.32, 1)
+theme_override_font_sizes/font_size = 17
+text = "SELO DE ANÁLISE COMBINATÓRIA"
+horizontal_alignment = 1
+
+[node name="QuestionLabel" type="RichTextLabel" parent="CenterContainer/ScrollPanel/Margin/VBox"]
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 19
+text = "Enunciado..."
+fit_content = true
+
+[node name="OptionsBox" type="VBoxContainer" parent="CenterContainer/ScrollPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="FeedbackLabel" type="RichTextLabel" parent="CenterContainer/ScrollPanel/Margin/VBox"]
+visible = false
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_font_sizes/bold_font_size = 17
+bbcode_enabled = true
+fit_content = true
+
+[node name="CloseBtn" type="Button" parent="CenterContainer/ScrollPanel/Margin/VBox"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 18
+text = "Continuar"

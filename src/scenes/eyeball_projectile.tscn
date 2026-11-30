@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/gameplay/projectiles/eyeball_projectile.gd" id="1_eye_proj"]
+[ext_resource type="Texture2D" path="res://assets/sprites/projectiles/eyeball_projectile.png" id="2_eye_tex"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eye"]
+radius = 8.0
+
+[node name="EyeballProjectile" type="Area2D"]
+z_index = 5
+collision_layer = 16
+collision_mask = 11
+script = ExtResource("1_eye_proj")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.85, 0.85)
+texture = ExtResource("2_eye_tex")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_eye")
