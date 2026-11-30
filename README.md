@@ -1,5 +1,7 @@
 # Fortaleza dos Selos — V27 (Hotfix de derrota e portas)
 
+🎮 **Baixar o Jogo (Windows):** [Clique aqui para baixar a Versão Final (v27)](https://github.com/tx-gabreeel/fortaleza-dos-selos-pc-v27/releases/tag/v27-final)
+
 **Projeto 2 — Escape Room: Jogo Digital de Análise Combinatória**  
 Engine: **Godot 4.3 ou superior** · Linguagem: **GDScript** · Gênero: **Escape Room 2D top-down**
 
